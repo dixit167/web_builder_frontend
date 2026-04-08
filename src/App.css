@@ -1,0 +1,61 @@
+.app-shell {
+  min-height: 100vh;
+  background: #eef4fb;
+}
+
+.page-title {
+  margin-bottom: 1.5rem;
+}
+
+.form-card,
+.preview-card,
+.public-card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 10px 40px rgba(35, 77, 109, 0.08);
+  background: #ffffff;
+}
+
+.product-input-group .btn-remove {
+  min-width: 40px;
+}
+
+.shop-hero {
+  background: #ffffff;
+  border-radius: 1rem 1rem 0 0;
+  padding: 1.75rem;
+}
+
+.shop-banner {
+  min-height: 120px;
+  background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.15), transparent 36%),
+    radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.1), transparent 28%);
+  border-radius: 1rem;
+}
+
+.shop-details {
+  letter-spacing: 0.01em;
+}
+
+.preview-card .product-item,
+.public-card .product-item {
+  border-bottom: 1px solid #e9eff5;
+  padding: 1rem 0;
+}
+
+.preview-card .product-item:last-child,
+.public-card .product-item:last-child {
+  border-bottom: none;
+}
+
+.preview-card .product-image,
+.public-card .product-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.btn-copy {
+  min-width: 140px;
+}
